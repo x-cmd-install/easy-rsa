@@ -14,11 +14,11 @@ x install easy-rsa
 
 ## Code insight
 
-Total: **6,319** lines of code across **24** files in the top 5 languages.
+Total: **6,314** lines of code across **24** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 6,289 | 1,428 | 977 | 6 |
+| Sh | 6,284 | 1,434 | 978 | 6 |
 | Batch | 30 | 3 | 6 | 2 |
 | Markdown | 0 | 1,017 | 418 | 12 |
 | Text | 0 | 591 | 135 | 4 |
@@ -41,7 +41,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.2.7` (2026-09-19)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-29
 - **Assets in release**: 6
 
 ## Popularity
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 500 · **Open PRs**: 8 · **Closed issues**: 710 · **Open issues**: 14 · **Commits**: 3021
+- **Releases**: 30 · **Merged PRs**: 501 · **Open PRs**: 8 · **Closed issues**: 711 · **Open issues**: 13 · **Commits**: 3026
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 1 | 1 | 1 | 10 |
-| last60d | 2026-09-30 | 0 | 9 | 1 | 6 | 1 | 14 |
-| 90d | 2026-08-31 | 1 | 13 | 2 | 13 | 2 | 26 |
-| last180d | 2026-06-02 | 1 | 19 | 2 | 17 | 4 | 43 |
-| 360d | 2025-12-04 | 3 | 27 | 8 | 28 | 9 | 82 |
-| last720d | 2024-12-09 | 6 | 89 | 8 | 91 | 10 | 530 |
+| 30d | 2026-10-31 | 0 | 5 | 1 | 2 | 0 | 13 |
+| last60d | 2026-10-01 | 0 | 10 | 1 | 7 | 0 | 17 |
+| 90d | 2026-09-01 | 1 | 14 | 2 | 13 | 0 | 29 |
+| last180d | 2026-06-03 | 1 | 20 | 2 | 18 | 3 | 46 |
+| 360d | 2025-12-05 | 3 | 27 | 8 | 27 | 8 | 85 |
+| last720d | 2024-12-10 | 6 | 90 | 8 | 92 | 9 | 530 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for easy-rsa lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:58:09Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:44:02Z._
