@@ -14,24 +14,24 @@ x install easy-rsa
 
 ## Code insight
 
-Total: **6,314** lines of code across **24** files in the top 5 languages.
+Total: **6,297** lines of code across **24** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 6,284 | 1,434 | 978 | 6 |
+| Sh | 6,267 | 1,434 | 980 | 6 |
 | Batch | 30 | 3 | 6 | 2 |
 | Markdown | 0 | 1,017 | 418 | 12 |
 | Text | 0 | 591 | 135 | 4 |
 
 ## OpenSSF Scorecard
 
-Overall score: **3.5 / 10**
+Overall score: **3.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/21 approved changesets -- score normalized to 1
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (2/10) — Found 4/19 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.2.7` (2026-09-19)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 4,492 · **Forks**: 1,230 · **Open issues**: 724 · **Contributors**: 71
+- **Stars**: 4,492 · **Forks**: 1,229 · **Open issues**: 725 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 501 · **Open PRs**: 8 · **Closed issues**: 711 · **Open issues**: 13 · **Commits**: 3026
+- **Releases**: 30 · **Merged PRs**: 502 · **Open PRs**: 8 · **Closed issues**: 711 · **Open issues**: 14 · **Commits**: 3030
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 5 | 1 | 2 | 0 | 13 |
-| last60d | 2026-10-01 | 0 | 10 | 1 | 7 | 0 | 17 |
-| 90d | 2026-09-01 | 1 | 14 | 2 | 13 | 0 | 29 |
-| last180d | 2026-06-03 | 1 | 20 | 2 | 18 | 3 | 46 |
-| 360d | 2025-12-05 | 3 | 27 | 8 | 27 | 8 | 85 |
-| last720d | 2024-12-10 | 6 | 90 | 8 | 92 | 9 | 530 |
+| 30d | 2026-11-01 | 0 | 6 | 1 | 2 | 1 | 15 |
+| last60d | 2026-10-02 | 0 | 10 | 1 | 6 | 1 | 19 |
+| 90d | 2026-09-02 | 1 | 15 | 2 | 13 | 1 | 31 |
+| last180d | 2026-06-04 | 1 | 21 | 2 | 18 | 4 | 48 |
+| 360d | 2025-12-06 | 3 | 28 | 8 | 27 | 9 | 87 |
+| last720d | 2024-12-11 | 6 | 91 | 8 | 92 | 10 | 532 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for easy-rsa lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:44:02Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:17:03Z._
