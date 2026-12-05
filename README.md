@@ -14,11 +14,11 @@ x install easy-rsa
 
 ## Code insight
 
-Total: **6,296** lines of code across **24** files in the top 5 languages.
+Total: **6,299** lines of code across **24** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 6,266 | 1,434 | 979 | 6 |
+| Sh | 6,269 | 1,436 | 980 | 6 |
 | Batch | 30 | 3 | 6 | 2 |
 | Markdown | 0 | 1,017 | 418 | 12 |
 | Text | 0 | 591 | 135 | 4 |
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.2.7` (2026-09-19)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 4,492 · **Forks**: 1,228 · **Open issues**: 726 · **Contributors**: 71
+- **Stars**: 4,493 · **Forks**: 1,228 · **Open issues**: 726 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 503 · **Open PRs**: 9 · **Closed issues**: 712 · **Open issues**: 14 · **Commits**: 3036
+- **Releases**: 30 · **Merged PRs**: 504 · **Open PRs**: 8 · **Closed issues**: 712 · **Open issues**: 14 · **Commits**: 3040
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 7 | 2 | 3 | 1 | 0 |
-| last60d | 2026-10-05 | 0 | 10 | 2 | 7 | 1 | 0 |
-| 90d | 2026-09-05 | 1 | 16 | 3 | 14 | 1 | 0 |
-| last180d | 2026-06-07 | 1 | 22 | 3 | 19 | 4 | 0 |
-| 360d | 2025-12-09 | 3 | 29 | 9 | 27 | 9 | 0 |
-| last720d | 2024-12-14 | 6 | 92 | 9 | 93 | 10 | 537 |
+| 30d | 2026-11-05 | 0 | 8 | 1 | 3 | 1 | 21 |
+| last60d | 2026-10-06 | 0 | 11 | 1 | 5 | 1 | 25 |
+| 90d | 2026-09-06 | 1 | 17 | 2 | 14 | 1 | 37 |
+| last180d | 2026-06-08 | 1 | 23 | 2 | 19 | 4 | 54 |
+| 360d | 2025-12-10 | 3 | 30 | 8 | 27 | 9 | 93 |
+| last720d | 2024-12-15 | 6 | 93 | 8 | 93 | 10 | 541 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for easy-rsa lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:37:18Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:42:05Z._
