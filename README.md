@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,495 · **Forks**: 1,228 · **Open issues**: 727 · **Contributors**: 71
+- **Stars**: 4,496 · **Forks**: 1,228 · **Open issues**: 727 · **Contributors**: 71
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 7 | 1 | 3 | 2 | 30 |
-| last60d | 2026-10-18 | 0 | 8 | 1 | 4 | 2 | 31 |
-| 90d | 2026-09-18 | 1 | 16 | 1 | 11 | 2 | 45 |
-| last180d | 2026-06-20 | 1 | 22 | 2 | 19 | 5 | 63 |
-| 360d | 2025-12-22 | 2 | 28 | 8 | 27 | 10 | 95 |
-| last720d | 2024-12-27 | 6 | 92 | 8 | 92 | 11 | 545 |
+| 30d | 2026-11-18 | 0 | 7 | 1 | 2 | 2 | 30 |
+| last60d | 2026-10-19 | 0 | 8 | 1 | 4 | 2 | 31 |
+| 90d | 2026-09-19 | 1 | 16 | 1 | 11 | 2 | 45 |
+| last180d | 2026-06-21 | 1 | 22 | 2 | 19 | 5 | 63 |
+| 360d | 2025-12-23 | 2 | 28 | 8 | 27 | 10 | 95 |
+| last720d | 2024-12-28 | 6 | 92 | 8 | 92 | 11 | 545 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for easy-rsa lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:42:03Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:56:13Z._
