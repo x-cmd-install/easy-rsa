@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 6 | 1 | 2 | 2 | 21 |
-| last60d | 2026-10-22 | 0 | 8 | 1 | 4 | 2 | 31 |
-| 90d | 2026-09-22 | 0 | 16 | 1 | 11 | 2 | 41 |
-| last180d | 2026-06-24 | 1 | 22 | 2 | 19 | 5 | 63 |
-| 360d | 2025-12-26 | 2 | 28 | 8 | 27 | 10 | 93 |
-| last720d | 2024-12-31 | 6 | 92 | 8 | 92 | 11 | 545 |
+| 30d | 2026-11-22 | 0 | 6 | 0 | 2 | 2 | 21 |
+| last60d | 2026-10-23 | 0 | 8 | 1 | 4 | 2 | 31 |
+| 90d | 2026-09-23 | 0 | 16 | 1 | 11 | 2 | 41 |
+| last180d | 2026-06-25 | 1 | 22 | 2 | 19 | 5 | 63 |
+| 360d | 2025-12-27 | 2 | 28 | 8 | 27 | 10 | 93 |
+| last720d | 2025-01-01 | 6 | 92 | 8 | 92 | 11 | 545 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for easy-rsa lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:27:43Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:50:07Z._
