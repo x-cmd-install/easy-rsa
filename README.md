@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,499 · **Forks**: 1,226 · **Open issues**: 728 · **Contributors**: 71
+- **Stars**: 4,498 · **Forks**: 1,226 · **Open issues**: 728 · **Contributors**: 71
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 5 | 0 | 2 | 3 | 21 |
-| last60d | 2026-10-25 | 0 | 8 | 1 | 3 | 3 | 31 |
-| 90d | 2026-09-25 | 0 | 16 | 1 | 11 | 3 | 41 |
-| last180d | 2026-06-27 | 1 | 22 | 2 | 19 | 6 | 63 |
-| 360d | 2025-12-29 | 2 | 28 | 8 | 27 | 11 | 93 |
-| last720d | 2025-01-03 | 6 | 92 | 8 | 91 | 12 | 545 |
+| 30d | 2026-11-25 | 0 | 5 | 0 | 2 | 3 | 21 |
+| last60d | 2026-10-26 | 0 | 8 | 1 | 3 | 3 | 31 |
+| 90d | 2026-09-26 | 0 | 15 | 1 | 11 | 3 | 41 |
+| last180d | 2026-06-28 | 1 | 22 | 2 | 19 | 6 | 63 |
+| 360d | 2025-12-30 | 2 | 28 | 8 | 27 | 11 | 93 |
+| last720d | 2025-01-04 | 6 | 92 | 8 | 91 | 12 | 545 |
 
 ## Release assets
 
@@ -86,7 +86,7 @@ Reported by **113** distros on [repology.org](https://repology.org/project/easy-
 | Ubuntu 26.04 LTS | `3.2.5` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `3.1.7` | ⚠️ outdated |
 | Arch | `3.2.7` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `3.2.7` | ✅ latest |
 | Fedora rawhide | `3.2.7` | ✅ latest |
 | Nix unstable | `3.2.7` | ✅ latest |
 | Void | `3.2.4` | ⚠️ outdated |
@@ -102,4 +102,4 @@ Install metadata for easy-rsa lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:46:59Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:01:48Z._
