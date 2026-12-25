@@ -1,3 +1,29 @@
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.0.8
+  origversion: 3.0.8-1
+  status: outdated
+  maintainers:
+    - michele.orru@ens.psl.eu
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.2.7
+  origversion: 3.2.7-1
+  status: newest
+  maintainers:
+    - lq27267@gmail.com
+  categories:
+    - misc
 - repo: raspbian_oldstable
   subrepo: main
   srcname: easy-rsa
@@ -37,36 +63,8 @@
     - lq27267@gmail.com
   categories:
     - misc
-- repo: homebrew
-  srcname: easy-rsa
-  visiblename: easy-rsa
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: CLI utility to build and manage a PKI CA
-- repo: kali_rolling
+- repo: pardus_21
   subrepo: main
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.2.7
-  origversion: 3.2.7-1
-  status: newest
-  maintainers:
-    - lq27267@gmail.com
-  categories:
-    - misc
-- repo: ptxdist
-  srcname: easy-rsa
-  visiblename: easy-rsa
-  version: 3.2.7
-  origversion: null
-  status: newest
-  licenses:
-    - GPL-2.0-only
-- repo: pureos_byzantium
-  subrepo: byzantium/main
   srcname: easy-rsa
   binnames:
     - easy-rsa
@@ -77,7 +75,20 @@
   maintainers:
     - michele.orru@ens.psl.eu
   categories:
-    - utils
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.2.2
+  origversion: 3.2.2-1
+  status: outdated
+  maintainers:
+    - lq27267@gmail.com
+  categories:
+    - misc
 - repo: alpine_3_18
   subrepo: community
   srcname: easy-rsa
@@ -195,6 +206,19 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-only
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.2.2
+  origversion: 3.2.2-1
+  status: outdated
+  maintainers:
+    - lq27267@gmail.com
+  categories:
+    - misc
 - repo: alpine_3_22
   subrepo: community
   srcname: easy-rsa
@@ -478,32 +502,6 @@
     - lq27267@gmail.com
   categories:
     - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.0.8
-  origversion: 3.0.8-1
-  status: outdated
-  maintainers:
-    - michele.orru@ens.psl.eu
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.2.7
-  origversion: 3.2.7-1
-  status: newest
-  maintainers:
-    - lq27267@gmail.com
-  categories:
-    - misc
 - repo: epel_7
   srcname: easy-rsa
   visiblename: easy-rsa
@@ -622,19 +620,6 @@
     - GPL-2.0-only
   categories:
     - Unspecified
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.2.2
-  origversion: 3.2.2-1
-  status: outdated
-  maintainers:
-    - lq27267@gmail.com
-  categories:
-    - utils
 - repo: fedora_42
   subrepo: updates
   srcname: easy-rsa
@@ -678,20 +663,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.2.7
-  origversion: 3.2.7-1.fc44
-  status: newest
-  summary: Simple shell based CA utility
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: easy-rsa
   binnames:
@@ -700,6 +671,20 @@
   version: 3.2.6
   origversion: 3.2.6-1.fc44
   status: legacy
+  summary: Simple shell based CA utility
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.2.7
+  origversion: 3.2.7-1.fc44
+  status: newest
   summary: Simple shell based CA utility
   licenses:
     - GPL-2.0-only
@@ -791,6 +776,26 @@
   origversion: null
   status: newest
   summary: CLI utility to build and manage a PKI CA
+- repo: homebrew
+  srcname: easy-rsa
+  visiblename: easy-rsa
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: CLI utility to build and manage a PKI CA
+- repo: kali_rolling
+  subrepo: main
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.2.7
+  origversion: 3.2.7-1
+  status: newest
+  maintainers:
+    - lq27267@gmail.com
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: app-crypt/easy-rsa
   visiblename: app-crypt/easy-rsa
@@ -1052,18 +1057,6 @@
   categories:
     - Productivity/Networking/Security
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: easy-rsa
-  visiblename: easy-rsa
-  version: 3.1.5
-  origversion: 3.1.5-bp156.1.1
-  status: legacy
-  summary: CLI utility to build and manage a PKI CA
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Productivity/Networking/Security
-- repo: opensuse_leap_15_6
   subrepo: updates/backports
   srcname: easy-rsa
   visiblename: easy-rsa
@@ -1087,6 +1080,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: easy-rsa
+  visiblename: easy-rsa
+  version: 3.1.5
+  origversion: 3.1.5-bp156.1.1
+  status: legacy
+  summary: CLI utility to build and manage a PKI CA
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Productivity/Networking/Security
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: easy-rsa
@@ -1101,45 +1106,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: pardus_21
-  subrepo: main
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.0.8
-  origversion: 3.0.8-1
-  status: outdated
-  maintainers:
-    - michele.orru@ens.psl.eu
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.2.2
-  origversion: 3.2.2-1
-  status: outdated
-  maintainers:
-    - lq27267@gmail.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: easy-rsa
-  binnames:
-    - easy-rsa
-  visiblename: easy-rsa
-  version: 3.2.2
-  origversion: 3.2.2-1
-  status: outdated
-  maintainers:
-    - lq27267@gmail.com
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: security/easy-rsa
   binname: easy-rsa
@@ -1182,6 +1148,40 @@
   version: 3.2.6
   origversion: 3.2.6-3
   status: outdated
+- repo: ptxdist
+  srcname: easy-rsa
+  visiblename: easy-rsa
+  version: 3.2.7
+  origversion: null
+  status: newest
+  licenses:
+    - GPL-2.0-only
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.0.8
+  origversion: 3.0.8-1
+  status: outdated
+  maintainers:
+    - michele.orru@ens.psl.eu
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: easy-rsa
+  binnames:
+    - easy-rsa
+  visiblename: easy-rsa
+  version: 3.2.2
+  origversion: 3.2.2-1
+  status: outdated
+  maintainers:
+    - lq27267@gmail.com
+  categories:
+    - utils
 - repo: ravenports
   srcname: easy-rsa
   binname: easy-rsa
