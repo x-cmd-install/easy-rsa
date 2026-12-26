@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 5 | 0 | 2 | 3 | 21 |
-| last60d | 2026-10-26 | 0 | 8 | 1 | 3 | 3 | 31 |
-| 90d | 2026-09-26 | 0 | 15 | 1 | 11 | 3 | 41 |
-| last180d | 2026-06-28 | 1 | 22 | 2 | 19 | 6 | 63 |
-| 360d | 2025-12-30 | 2 | 28 | 8 | 27 | 11 | 93 |
-| last720d | 2025-01-04 | 6 | 92 | 8 | 91 | 12 | 545 |
+| 30d | 2026-11-26 | 0 | 4 | 0 | 2 | 3 | 21 |
+| last60d | 2026-10-27 | 0 | 8 | 1 | 3 | 3 | 31 |
+| 90d | 2026-09-27 | 0 | 14 | 1 | 9 | 3 | 41 |
+| last180d | 2026-06-29 | 1 | 22 | 2 | 19 | 6 | 63 |
+| 360d | 2025-12-31 | 2 | 28 | 8 | 27 | 11 | 93 |
+| last720d | 2025-01-05 | 6 | 92 | 8 | 91 | 12 | 545 |
 
 ## Release assets
 
@@ -76,7 +76,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **113** distros on [repology.org](https://repology.org/project/easy-rsa). **28** are ✅ on the latest upstream release, **71** are ⚠️ on an older version.
+Reported by **113** distros on [repology.org](https://repology.org/project/easy-rsa). **29** are ✅ on the latest upstream release, **70** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -102,4 +102,4 @@ Install metadata for easy-rsa lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:01:48Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:44:39Z._
